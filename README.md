@@ -15,10 +15,6 @@ Die Menüliste wird aus den Metadaten in den einzelnen Spielordnern erzeugt.
 | **SUPERBALL** | Rolle eine Kugel durch die Spielszone, weiche fallenden Scheiben aus und sammle Schilde sowie Zeitlupe. | `games/superball/` |
 | **SPACE INVADERS** | Verteidige die Erde gegen Wellen von Invasoren. Das Spiel bietet drei Leben und einen UFO-Bonus. | `games/space-invaders/` |
 | **NEON DODGE** | Weiche immer schneller werdenden Hindernissen aus, sammle Schutzschilde und verbessere deinen Rekord. | `games/neon-dodge/` |
-| **MEMORY** | Finde alle Kartenpaare mit möglichst wenigen Zügen. | `games/memory/` |
-| **KERNEL PANIC** | Überlebe Malware-Wellen, sammle Datenfragmente und kombiniere Firewall-Upgrades. | `games/kernelpanic/` |
-| **WORDRUSH** | Entschlüssle rotierende Buchstaben und finde zehn Wörter in 30 Sekunden. | `games/wordrush/` |
-
 ## Funktionen
 
 - Zentrales Menü mit automatisch erzeugter Spieleliste
